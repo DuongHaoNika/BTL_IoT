@@ -12,7 +12,7 @@ const authJwt = require("./authJwt");
 const fs = require("fs");                    // 🔴 NEW
 
 // Kết nối database
-mongoose.connect('mongodb+srv://hao510duong_db_user:RKXog3Ejlf7oVVvk@cluster0.a2qrjea.mongodb.net/iot?appName=Cluster0');
+mongoose.connect('mongodb+srv://hao510duong_db_user:hehe@cluster0.a2qrjea.mongodb.net/iot?appName=Cluster0');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
